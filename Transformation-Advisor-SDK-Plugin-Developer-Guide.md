@@ -20,7 +20,7 @@ In this document we use IntelliJ as the Java development tool.
         </dependency>
     </dependencies>
 ```
-![Image1](https://media.github.ibm.com/user/17684/files/49955000-53f0-11ea-92eb-af324a0cec9b)
+[[images/image2.png]]
    Then click the `Import All Maven Projects` button in the Maven Tool Panel.  
 
 If the specific version of the TA SDK cannot be found in the maven central repository,  you can clone the [TA SDK Repo](https://github.com/IBM/transformation-advisor-sdk) and build the jar files locally.
@@ -83,7 +83,7 @@ mvn clean install
 
     Create a `META-INF/services/com.ibm.ta.sdk.spi.plugin.PluginProvider`  file under your project's `src/main/resources/` directory, the content of this file is just the full class name of your new plug-in java file.
 
-![Image2](https://media.github.ibm.com/user/17684/files/f5de3300-53fe-11ea-8d9b-382ae608e498)
+[[images/image3.png]]
 
 6.  Create your skeleton plug-in Java class.
     
@@ -202,8 +202,8 @@ Run 'TADataCollector MIDDLEWARE COMMAND --help' for more information on a comman
 
 9.  Add the business logic in the collect command
     
-    In the collect() method,  you add your middleware specific business logic to detect your relevant product information, and use this information to generate the environment object,  which represents the server envinroment your product is running on.  You can create multiple collections for a given environment.  Each collection can contain multiple assessment units.  The assessmentUnit is the actual item you wish to modernise. For example consider  the WebSphere Application Server case:
- - You gather your envinroment information for the server instance
+    In the collect() method,  you add your middleware specific business logic to detect your relevant product information, and use this information to generate the environment object,  which represents the server environment your product is running on.  You can create multiple collections for a given environment.  Each collection can contain multiple assessment units.  The assessmentUnit is the actual item you wish to modernise. For example consider  the WebSphere Application Server case:
+ - You gather your environment information for the server instance
  - The collection will be the WAS profile 
  - The assessment unit is a deployed application.   
 
@@ -255,8 +255,7 @@ Create the `/sampleData/application1.json` file under under your project's `src/
    Test it using this command:
 ```java -jar target/ta-sdk-demo-1.0-SNAPSHOT.jar demo collect /opt/DemoSoftware```     
    You will see the environment.json file created under the output directory and the assessment unit's data file application1.json also copied to the output directory.
-![Image3](https://media.github.ibm.com/user/17684/files/b345c900-59b1-11ea-95fe-8fb91582f709)
-
+[[images/image5.png]]
 
 10. Create the issues, complexity, category and target json files
 
@@ -406,7 +405,7 @@ Create the `/sampleData/application1.json` file under under your project's `src/
 java -jar target/ta-sdk-demo-1.0-SNAPSHOT.jar demo assess /opt/DemoSoftware   
 ```
 You should see that the recommendations.json file is created under the output directory,  and an archive file for this collection is also generated.
-![Image4](https://media.github.ibm.com/user/17684/files/c22f7a00-59b7-11ea-90d9-9c04a527b0ac)
+[[images/image6.png]]
 
 
 12.  Test the report command
@@ -427,7 +426,7 @@ java -jar target/ta-sdk-demo-1.0-SNAPSHOT.jar demo run /opt/DemoSoftware
 ```
 
    You can check that all the files are generated under the output/ directory.
-![Image5](https://media.github.ibm.com/user/17684/files/c5793480-59bc-11ea-93fc-681177752d8b)
+[[images/image7.png]]
 
 Here is the source files for this demo project
 
