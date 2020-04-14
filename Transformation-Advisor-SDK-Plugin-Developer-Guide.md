@@ -384,15 +384,9 @@ Create the `/sampleData/application1.json` file under under your project's `src/
    Create the target.json file using this content:
 ```
 {
-  "security": {
-    "title": "Authentication considerations"
-  },
-  "exits": {
-    "title": "Exit and custom binary considerations"
-  },
-  "cluster": {
-    "title": "Cluster considerations"
-  }
+  "productName": "DemoOnCloud",
+  "productVersion": "19.0.0",
+  "runtime": "ACE"
 }
 ```
 
