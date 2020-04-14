@@ -16,7 +16,7 @@ In this document we use IntelliJ as the Java development tool.
         <dependency>
             <groupId>com.ibm.ta.sdk</groupId>
             <artifactId>ta-sdk-core</artifactId>
-            <version>0.5.2</version>
+            <version>0.5.2-2</version>
         </dependency>
     </dependencies>
 ```
