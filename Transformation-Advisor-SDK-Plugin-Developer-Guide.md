@@ -30,7 +30,7 @@ Once the build completes the TA SDK jar files will be stored in your local maven
 ```
 git clone https://github.com/IBM/transformation-advisor-sdk.git
 cd transformation-advisor-sdk/
-mvn clean install
+mvn clean install -Pdev
 ```
 
 4.  Add plug-in build and steps to your project's pom.xml file.
