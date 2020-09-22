@@ -1,3 +1,5 @@
+See [docs/GettingStarted.md](https://github.com/IBM/transformation-advisor-sdk/blob/master/docs/GettingStarted.md) for latest Guide
+
 # Transformation Advisor SDK Plugin Developer Guide
 
 This document provides a step by step guide for developers to use the Transformation Advisor(TA) SDK to develop new middleware plug-ins which will be used in the TA data collector.
